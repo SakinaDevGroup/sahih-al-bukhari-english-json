@@ -1,0 +1,12 @@
+{
+  "id": "sahih-al-bukhari-english-json",
+  "version": "1.0.0",
+  "format": 1,
+  "files": {
+    "en": {
+      "path": "data/sahih-al-bukhari-english.json.gz",
+      "size": 1262307,
+      "sha256": "86c795f202b8e788b5aef1aac5b65918b4136ae04ebc8a4b37b5a776d3fb8e16"
+    }
+  }
+}
